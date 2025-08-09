@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr"
+      crossorigin="anonymous"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+    />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Nike Sportswear</title>
+        <link rel="icon" href="logo/logo.png"/>
+    <style>
+
+
+      .container2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  margin: 5%;
+  padding: 5%;
+  border-radius: 20px;
+  margin-top: 100px;
+}
+
+.image img {
+  width: 100%;
+  height: auto;
+  border-radius: 20px;
+  filter: drop-shadow(2px 1px 4px);
+}
+
+.contain {
+  width: 100%;
+}
+
+.contain h2 {
+  font-weight: bold;
+  font-size: 40px;
+}
+
+.star {
+  color: gold;
+  margin: 10px 0;
+}
+
+.contain p {
+  font-size: 18px;
+}
+
+span {
+  font-weight: bold;
+  font-size: 18px;
+}
+
+label {
+  font-size: 16px;
+  margin-top: 15px;
+  display: block;
+}
+
+select.form-select {
+  margin-top: 5px;
+  max-width: 200px;
+}
+.back-home{
+  display: flex;
+  justify-content: end;
+  margin-right: 50px;
+  font-size: 2rem;
+  text-decoration: none;
+
+}
+i{
+  margin-top: 10px;
+}
+label {
+  font-size: 16px;
+  margin-top: 15px;
+  display: block;
+}
+.box-size ul{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    list-style-type:none;
+    margin-top: 20px;
+}
+.box1{
+    background-color: rgb(171, 169, 169);
+    width: 50px;
+    padding: 10px;
+    text-align: center;
+}
+
+/* RESPONSIVE STYLES */
+@media (max-width: 768px) {
+  .container2 {
+    grid-template-columns: 1fr;
+    padding: 20px;
+  }
+
+  .contain h2 {
+    font-size: 28px;
+  }
+
+  .contain p,
+  span {
+    font-size: 16px;
+  }
+
+  select.form-select {
+    width: 100%;
+  }
+}
+
+
+     
+    </style>
+  </head>
+  <body>
+    <header>
+      <nav
+        class="navbar navbar-expand-lg navbar-dark fixed-top bg-black"
+        id="mainNav"
+      >
+        <div class="container">
+          <a class="navbar-brand" href="#page-top"
+            ><img src="logo/nike-logo-nike-icon-free-free-vector.jpg"  alt="..." style="width: 50px; height: auto;"
+          /></a>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarResponsive"
+            aria-controls="navbarResponsive"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            Menu
+            <i class="fas fa-bars ms-1"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarResponsive">
+            <ul class="navbar-nav text-uppercase ms-auto py-4 py-lg-0">
+              <li class="nav-item">
+                <a class="nav-link" href="index.html">Home Page</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#about">About Us</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#contact">Contact</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <div class="container2">
+      <div class="image">
+        <img src="Image/shirt 1.avif" alt="" />
+      </div>
+      <div class="contain">
+        <h2>Nike</h2>
+        <div class="star">
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+        </div>
+        <p>
+          Max90 tees have a loose fit with dropped shoulders, longer sleeves and a roomy feel through the body and hips for a casual look. Midweight cotton feels soft and slightly structured for durable, daily comfort.
+        </p>
+        <p><span>Price:</span>45$</p>
+
+  
+        <label for="">Selected Size: No size selected</label>
+        <div class="box-size">
+            <ul>
+                <li class="box1">XL</li>
+                <li class="box1">XS</li>
+                <li class="box1">S</li>
+                <li class="box1">M</li>
+                <li class="box1">L</li>
+                <li class="box1">XXL</li>
+                <li class="box1">XXXL</li>
+            </ul>
+        </div>
+      </div>
+    </div>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+      crossorigin="anonymous"
+    >
+
+  </script>
+  </body>
+</html>
